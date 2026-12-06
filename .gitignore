@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+.env.*
+
+# Dataset dan Riwayat Prediksi
+data/*.csv
+
+# Logs
+logs/*.csv
+logs/*.log
+
+# Model hasil training
+models/*.joblib
+
+# System Files
+.DS_Store
+Thumbs.db
