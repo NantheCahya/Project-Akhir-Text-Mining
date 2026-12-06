@@ -1,4 +1,4 @@
-# Project Akhir Text Mining — Klasifikasi Berita Liputan6 2025
+# Project Akhir Text Mining — Klasifikasi Berita Liputan6 Menggunakan Metode TF-IDF dan Algoritma LinearSVC
 
 ## Target penelitian
 - 4 kelas: olahraga, politik, ekonomi, kesehatan
